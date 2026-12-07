@@ -4,6 +4,8 @@ Detecta en qué idioma está un texto sin enviarlo a ningún servidor. Reconoce 
 
 **Pruébalo online:** [Detector de idioma gratis en El Oráculo IA](https://eloraculoia.com/detector-de-idioma/)
 
+![Detector de idioma detectando un texto en portugués, con los idiomas más parecidos debajo](docs/captura.jpg)
+
 ## Qué hace
 
 - Detecta el idioma mientras escribes y muestra los cuatro idiomas más parecidos con su puntuación.
